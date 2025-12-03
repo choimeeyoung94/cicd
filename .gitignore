@@ -1,0 +1,19 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Gradle / Maven
+/.gradle
+/build/
+target/
+
+# Node
+/node_modules
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# env / secrets
+.env
+*.pem
